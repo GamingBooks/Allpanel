@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Mahadev Play Arena — All the action. One address.</title>
+  <meta name="description" content="Asia's Trusted Sports & Interactive Game Play Hub. Cricket, football, tennis and 150+ online skill & arcade titles—with fast withdrawal support 24/7. Platforms: Allpanel, Cricxbet99, Diamond99." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #070b08;
+      --bg-card: #0d140f;
+      --bg-card-elevated: #111a14;
+      --border-subtle: #1b2b20;
+      --border-green: #1e3d26;
+      --green-primary: #39d353;
+      --green-btn: #2ec849;
+      --green-btn-hover: #26b13e;
+      --gold-accent: #d4af37;
+      --text-white: #ffffff;
+      --text-muted: #9aa89e;
+      --text-dim: #627066;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #030504;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-white);
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      position: relative;
+      padding-bottom: 74px;
+      box-shadow: 0 0 50px rgba(0, 0, 0, 0.9);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Top Header */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      background: rgba(7, 11, 8, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-accent);
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.18), rgba(7, 11, 8, 0.9));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--gold-accent);
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--text-white);
+    }
+
+    .nav-wa-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--green-btn);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #041307;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+      box-shadow: 0 4px 14px rgba(46, 200, 73, 0.3);
+    }
+
+    .nav-wa-btn:active {
+      transform: scale(0.95);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 36px 20px 26px;
+      background:
+        linear-gradient(180deg, rgba(7, 11, 8, 0.62) 0%, rgba(7, 11, 8, 0.85) 65%, var(--bg-dark) 100%),
+        radial-gradient(circle at 80% 35%, rgba(57, 211, 83, 0.16), transparent 60%),
+        linear-gradient(135deg, #162419 0%, #09120b 50%, #141c12 100%);
+      overflow: hidden;
+    }
+
+    .hero-bg-art {
+      position: absolute;
+      right: -12px;
+      top: 18px;
+      width: 190px;
+      height: 290px;
+      opacity: 0.16;
+      pointer-events: none;
+    }
+
+    .eyebrow-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-accent);
+      margin-bottom: 18px;
+    }
+
+    .welcome-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .hero-title {
+      font-size: 40px;
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .hero-title span {
+      color: var(--green-primary);
+    }
+
+    .hero-subtitle {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-desc {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      max-width: 345px;
+      margin-bottom: 24px;
+    }
+
+    .btn-whatsapp-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background-color: var(--green-btn);
+      color: #031206;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 13px 18px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(46, 200, 73, 0.28);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-whatsapp-hero:hover {
+      background-color: var(--green-btn-hover);
+    }
+
+    .btn-whatsapp-hero:active {
+      transform: scale(0.98);
+    }
+
+    .btn-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .discover-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 18px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #d6dfd8;
+    }
+
+    .discover-link span {
+      color: var(--gold-accent);
+    }
+
+    .hero-tags {
+      margin-top: 34px;
+      padding-top: 14px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-tags::before {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background: var(--text-dim);
+    }
+
+    /* Stats Strip */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background-color: #0a100c;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 18px 10px;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 0 6px;
+    }
+
+    .stat-item:not(:last-child) {
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    .stat-value {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--green-primary);
+      line-height: 1.2;
+      margin-bottom: 3px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Section Base */
+    .section {
+      padding: 36px 20px;
+    }
+
+    .section-eyebrow {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-accent);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .section-title span {
+      color: var(--green-primary);
+      display: block;
+    }
+
+    .section-desc {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    /* Feature Cards (01, 02, 03) */
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .feature-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 20px;
+      transition: border-color 0.2s ease;
+    }
+
+    .feature-card:hover {
+      border-color: var(--border-green);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .card-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-dim);
+      letter-spacing: 0.06em;
+    }
+
+    .card-icon {
+      color: var(--gold-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 8px;
+    }
+
+    .card-text {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .card-footer-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-primary);
+    }
+
+    /* Playing Platforms Section */
+    .platforms-section {
+      padding: 10px 20px 36px;
+    }
+
+    .platforms-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .platform-card {
+      background: linear-gradient(145deg, #0f1812 0%, #0a100c 100%);
+      border: 1px solid var(--border-green);
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .platform-info {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .platform-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: rgba(57, 211, 83, 0.1);
+      border: 1px solid rgba(57, 211, 83, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--green-primary);
+      flex-shrink: 0;
+    }
+
+    .platform-badge.gold {
+      background: rgba(212, 175, 55, 0.12);
+      border-color: rgba(212, 175, 55, 0.35);
+      color: var(--gold-accent);
+    }
+
+    .platform-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 3px;
+    }
+
+    .platform-meta {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .platform-cta {
+      background-color: rgba(46, 200, 73, 0.14);
+      border: 1px solid rgba(46, 200, 73, 0.45);
+      color: var(--green-primary);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .platform-cta:hover {
+      background-color: var(--green-btn);
+      color: #031206;
+    }
+
+    /* Ready When You Are Section */
+    .cta-section {
+      padding: 32px 20px 36px;
+      background: linear-gradient(180deg, var(--bg-dark) 0%, #0b130e 100%);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .feature-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #d6dfd8;
+      margin-bottom: 22px;
+    }
+
+    .feature-pill svg {
+      color: var(--gold-accent);
+    }
+
+    .getting-started-box {
+      background-color: #090e0b;
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px 18px;
+    }
+
+    .gs-header {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .gs-header svg {
+      color: var(--green-primary);
+    }
+
+    .limits-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 18px;
+    }
+
+    .limit-label {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .limit-value {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--text-white);
+      letter-spacing: -0.02em;
+    }
+
+    .direct-number-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .dn-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 4px;
+    }
+
+    .dn-value {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-white);
+      letter-spacing: 0.02em;
+    }
+
+    .dn-arrow {
+      color: var(--gold-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(212, 175, 55, 0.1);
+    }
+
+    .btn-message-team {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      background-color: var(--green-btn);
+      color: #031206;
+      font-size: 14.5px;
+      font-weight: 800;
+      padding: 14px 18px;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(46, 200, 73, 0.25);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-message-team:hover {
+      background-color: var(--green-btn-hover);
+    }
+
+    .btn-message-team:active {
+      transform: scale(0.98);
+    }
+
+    .disclaimer-mini {
+      text-align: center;
+      font-size: 10.5px;
+      color: var(--text-dim);
+      margin-top: 12px;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 24px 20px 28px;
+      border-top: 1px solid var(--border-subtle);
+      background-color: #060907;
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--text-white);
+    }
+
+    .footer-copy {
+      font-size: 11px;
+      color: var(--text-dim);
+      line-height: 1.5;
+    }
+
+    /* Fixed Bottom Bar */
+    .sticky-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      z-index: 50;
+      padding: 10px 14px;
+      background: rgba(7, 11, 8, 0.92);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .sticky-wa-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      background-color: var(--green-btn);
+      color: #031206;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 13px 18px;
+      border-radius: 10px;
+      box-shadow: 0 4px 18px rgba(46, 200, 73, 0.35);
+    }
+
+    .sticky-wa-btn:active {
+      transform: scale(0.99);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <div class="brand-icon" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2v20"/>
+          <path d="M5 7c0 4 3 6 7 6s7-2 7-6"/>
+          <path d="M5 4v3"/>
+          <path d="M19 4v3"/>
+          <path d="M9 21h6"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">MAHADEV</span>
+        <span class="brand-sub">PLAY ARENA</span>
+      </div>
+    </a>
+
+    <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="nav-wa-btn" aria-label="Chat on WhatsApp">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+    </a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Decorative Cricket Stumps Graphic -->
+    <svg class="hero-bg-art" viewBox="0 0 160 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="42" y="30" width="10" height="220" rx="4" fill="#d4af37"/>
+      <rect x="75" y="30" width="10" height="220" rx="4" fill="#d4af37"/>
+      <rect x="108" y="30" width="10" height="220" rx="4" fill="#d4af37"/>
+      <rect x="38" y="22" width="42" height="7" rx="3" fill="#ffffff"/>
+      <rect x="82" y="22" width="42" height="7" rx="3" fill="#ffffff"/>
+    </svg>
+
+    <div class="eyebrow-gold">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2l2.4 7.4h7.6l-6.2 4.5 2.4 7.4-6.2-4.5-6.2 4.5 2.4-7.4-6.2-4.5h7.6z"/>
+      </svg>
+      TRUSTED ONLINE GAME PLAY HUB
+    </div>
+
+    <div class="welcome-label">WELCOME TO</div>
+    <h1 class="hero-title">Mahadev <span>Arena</span></h1>
+    <p class="hero-subtitle">All the action. One address.</p>
+    <p class="hero-desc">
+      Cricket, football, tennis and 150+ interactive game play titles—backed by trusted support and fast withdrawal service 24/7.
+    </p>
+
+    <div>
+      <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero">
+        <span class="btn-left">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Chat on WhatsApp
+        </span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
+    </div>
+
+    <a href="#pick-your-play" class="discover-link">
+      Explore Game Play <span>↓</span>
+    </a>
+
+    <div class="hero-tags">
+      SPORTS · GAME PLAY · 24/7 DESK
+    </div>
+  </section>
+
+  <!-- Stats Strip -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-value">150+</div>
+      <div class="stat-label">Game titles</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">24/7</div>
+      <div class="stat-label">Trusted support</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">₹200</div>
+      <div class="stat-label">Starter ID</div>
+    </div>
+  </div>
+
+  <!-- Pick Your Play Section -->
+  <section id="pick-your-play" class="section">
+    <div class="section-eyebrow">PICK YOUR PLAY</div>
+    <h2 class="section-title">Your game.<span>Your way.</span></h2>
+    <p class="section-desc">
+      From match day thrills to interactive game night, experience smooth play built for speed and reliability.
+    </p>
+
+    <div class="cards-stack">
+      <!-- Card 01 -->
+      <div class="feature-card">
+        <div class="card-top">
+          <span class="card-num">01</span>
+          <span class="card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+              <path d="M4 22h16"/>
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+            </svg>
+          </span>
+        </div>
+        <h3 class="card-title">Live Sports Action</h3>
+        <p class="card-text">
+          Cricket, football and tennis—stay connected with every match you follow.
+        </p>
+        <div class="card-footer-tag">FRESH MATCHES EVERY DAY</div>
+      </div>
+
+      <!-- Card 02 -->
+      <div class="feature-card">
+        <div class="card-top">
+          <span class="card-num">02</span>
+          <span class="card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="6" y1="12" x2="10" y2="12"></line>
+              <line x1="8" y1="10" x2="8" y2="14"></line>
+              <line x1="15" y1="13" x2="15.01" y2="13"></line>
+              <line x1="18" y1="11" x2="18.01" y2="11"></line>
+              <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+            </svg>
+          </span>
+        </div>
+        <h3 class="card-title">Interactive Game Play</h3>
+        <p class="card-text">
+          Discover more than 150 fast-paced digital &amp; arcade games in one seamless hub.
+        </p>
+        <div class="card-footer-tag">150+ TITLES TO EXPLORE</div>
+      </div>
+
+      <!-- Card 03 -->
+      <div class="feature-card">
+        <div class="card-top">
+          <span class="card-num">03</span>
+          <span class="card-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </span>
+        </div>
+        <h3 class="card-title">Trusted &amp; Always On</h3>
+        <p class="card-text">
+          Instant account top-ups with fast withdrawal assistance available 24/7.
+        </p>
+        <div class="card-footer-tag">FAST WITHDRAWAL DESK</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Playing Platforms Section -->
+  <section id="platforms" class="platforms-section">
+    <div class="section-eyebrow">VERIFIED PLATFORMS</div>
+    <h2 class="section-title">Trusted IDs.<span>Instant Access.</span></h2>
+    <p class="section-desc">
+      Get your verified game play ID on top-rated platforms directly via WhatsApp.
+    </p>
+
+    <div class="platforms-grid">
+      <!-- Allpanel -->
+      <div class="platform-card">
+        <div class="platform-info">
+          <div class="platform-badge">AP</div>
+          <div>
+            <div class="platform-name">Allpanel</div>
+            <div class="platform-meta">Sports Hub · Game Play · Fast Withdrawal</div>
+          </div>
+        </div>
+        <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="platform-cta">
+          Get ID ↗
+        </a>
+      </div>
+
+      <!-- Cricxbet99 -->
+      <div class="platform-card">
+        <div class="platform-info">
+          <div class="platform-badge gold">CX</div>
+          <div>
+            <div class="platform-name">Cricxbet99</div>
+            <div class="platform-meta">Live Cricket Hub · Trusted Service</div>
+          </div>
+        </div>
+        <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="platform-cta">
+          Get ID ↗
+        </a>
+      </div>
+
+      <!-- Diamond99 -->
+      <div class="platform-card">
+        <div class="platform-info">
+          <div class="platform-badge">D99</div>
+          <div>
+            <div class="platform-name">Diamond99</div>
+            <div class="platform-meta">Premium Arena · 24/7 Support Desk</div>
+          </div>
+        </div>
+        <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="platform-cta">
+          Get ID ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ready When You Are Section -->
+  <section id="get-started" class="cta-section">
+    <div class="section-eyebrow">YOUR NEXT MOVE</div>
+    <h2 class="section-title">Ready when<span>you are.</span></h2>
+    <p class="section-desc">
+      Connect with our team for instant ID setup and smooth payment assistance around the clock.
+    </p>
+
+    <div class="feature-pill">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"></circle>
+        <polyline points="12 6 12 12 16 14"></polyline>
+      </svg>
+      24/7 instant refill &amp; fast withdrawal
+    </div>
+
+    <div class="getting-started-box">
+      <div class="gs-header">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        GETTING STARTED
+      </div>
+
+      <div class="limits-row">
+        <div>
+          <div class="limit-label">Starter ID</div>
+          <div class="limit-value">₹200</div>
+        </div>
+        <div>
+          <div class="limit-label">Min Entry</div>
+          <div class="limit-value">₹100</div>
+        </div>
+      </div>
+
+      <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="direct-number-row">
+        <div>
+          <div class="dn-label">DIRECT HELPLINE</div>
+          <div class="dn-value">+639558543581</div>
+        </div>
+        <div class="dn-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </div>
+      </a>
+
+      <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="btn-message-team">
+        <span class="btn-left">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Message our team
+        </span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
+
+      <div class="disclaimer-mini">18+ only · Verified &amp; trusted community.</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand-icon" style="width: 28px; height: 28px;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20"/>
+            <path d="M5 7c0 4 3 6 7 6s7-2 7-6"/>
+            <path d="M5 4v3"/>
+            <path d="M19 4v3"/>
+          </svg>
+        </div>
+        <span>MAHADEV PLAY ARENA</span>
+      </div>
+      <span style="color: var(--gold-accent); font-size: 14px;">✦</span>
+    </div>
+    <p class="footer-copy">
+      18+ only. Play responsibly and enjoy fair digital entertainment. Supported platforms: Allpanel, Cricxbet99 &amp; Diamond99.
+    </p>
+  </footer>
+
+  <!-- Sticky Bottom WhatsApp Bar -->
+  <div class="sticky-bottom-bar">
+    <a href="https://wa.aisensy.com/aabxq0" target="_blank" rel="noopener noreferrer" class="sticky-wa-btn">
+      <span class="btn-left">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+        Chat with us on WhatsApp
+      </span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="7" y1="17" x2="17" y2="7"></line>
+        <polyline points="7 7 17 7 17 17"></polyline>
+      </svg>
+    </a>
+  </div>
+
+</body>
+</html>
